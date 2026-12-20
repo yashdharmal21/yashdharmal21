@@ -14,9 +14,9 @@ The original campus edition pairs a Flask app with a TCP question service and My
 
 A Flask prototype that compares an uploaded image’s SHA-256 hash with a MySQL record. A separate analysis uses Pillow and OpenCV to show differences introduced by JPEG compression.
 
-### [Ration Stockroom](https://github.com/yashdharmal21/ration-stockroom-demo)
+### Ration Stockroom
 
-A browser-based tool for looking up ration cards by QR code, recording partial distributions and exporting monthly registers to Excel. The repository contains the browser edition. The live shop requires staff access.
+I built a staff-only inventory app for QR card lookup, partial distributions and monthly Excel reports using Cloudflare Workers and D1. The source and shop records are private.
 
 ## Experience
 
