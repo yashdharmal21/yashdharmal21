@@ -12,7 +12,7 @@ The original campus edition pairs a Flask app with a TCP question service and My
 
 ### [DeepSteg](https://github.com/yashdharmal21/DeepSteg)
 
-A Flask prototype that compares an uploaded image’s SHA-256 hash with a MySQL record. A separate analysis uses Pillow and OpenCV to show differences introduced by JPEG compression.
+[Try the interactive comparison](https://yashdharmal21.github.io/DeepSteg/) to spot an added balloon in a mountain landscape. The web app compares images locally, visualises JPEG compression changes and exports PDF reports. The original Flask prototype uses MySQL, Pillow and OpenCV.
 
 ### Ration Stockroom
 
