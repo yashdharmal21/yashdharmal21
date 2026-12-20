@@ -1,25 +1,28 @@
 # Yash Dharmal
 
-Software developer in Maharashtra, India. I build web applications for the people who run stockrooms, manage orders and organise events. I’m currently completing my MCA at G H Raisoni, Jalgaon (2027).
+I build web apps for inventory teams and event organisers. I’m completing my MCA at G H Raisoni, Jalgaon (2027).
 
-## Selected work
+[LinkedIn](https://www.linkedin.com/in/yashdharmal21/) · [Quiz Circuit student portal](https://smart-campus-quiz.yashdharmal21.workers.dev/) · [DeepSteg on Devfolio](https://devfolio.co/projects/deepsteg-4db9)
 
-| Project | What I built | Technologies |
-| --- | --- | --- |
-| [Ration Stockroom](https://github.com/yashdharmal21/ration-stockroom-demo) | A browser demo for looking up ration cards by QR code, recording partial distributions and exporting monthly registers. | JavaScript, SheetJS, jsQR |
-| [IT Quiz Application](https://github.com/yashdharmal21/IT-Quiz-Application) | A team quiz that draws 25 questions per round from a TCP service and checks both participants for repeat attempts. | Python, Flask, MySQL |
-| [DeepSteg](https://github.com/yashdharmal21/DeepSteg) | An image verification prototype that compares uploaded files with stored hashes and reports compression differences. | Flask, OpenCV, Pillow |
+## Selected projects
 
-## Professional experience
+### [IT Quiz Application](https://github.com/yashdharmal21/IT-Quiz-Application)
 
-At Arobic Lifesciences I built an internal order portal and maintained inventory tracking. At Manasvi Tech Solutions I worked on academy management and QR-based exhibition check-in.
+The original campus edition pairs a Flask app with a TCP question service and MySQL. I built a [web edition](https://smart-campus-quiz.yashdharmal21.workers.dev/) using Cloudflare Workers and D1 so teams can join from different networks. Organisers can upload Excel questions and track live rankings. **Students need an event code to play.**
 
-**Backend** · Python, Flask, PHP, CodeIgniter, REST APIs  
-**Data** · MySQL, SQLite, Cloudflare D1  
-**Frontend** · JavaScript, HTML, CSS, Jinja2
+### [DeepSteg](https://github.com/yashdharmal21/DeepSteg)
+
+A Flask prototype that compares an uploaded image’s SHA-256 hash with a MySQL record. A separate analysis uses Pillow and OpenCV to show differences introduced by JPEG compression.
+
+### [Ration Stockroom](https://github.com/yashdharmal21/ration-stockroom-demo)
+
+A browser-based tool for looking up ration cards by QR code, recording partial distributions and exporting monthly registers to Excel. The repository contains the browser edition. The live shop requires staff access.
+
+## Experience
+
+- **Arobic Lifesciences** — Built an internal order portal and maintained inventory tracking.
+- **Manasvi Tech Solutions** — Worked on academy management and QR-based exhibition check-in.
 
 ## Research
 
 Co-author of [Design and Evaluation of Mindfulness and Meditation Applications for Enhanced User Well-being](https://thejournalshouse.com/index.php/Journal-Machine-Learning/article/view/2395) (2026).
-
-[Connect on LinkedIn](https://www.linkedin.com/in/yashdharmal21/) · [DeepSteg on Devfolio](https://devfolio.co/projects/deepsteg-4db9)
